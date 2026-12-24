@@ -16,7 +16,7 @@
     "pretest": "mp-testing check"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.6",
+    "@11ty/eleventy": "3.2.0",
     "@machinapractica/testing": "0.1.0-alpha.1",
     "@playwright/test": "1.63.0"
   },
